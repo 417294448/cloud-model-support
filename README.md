@@ -86,6 +86,7 @@ Only needed if you're refreshing data, not for viewing the page:
 | `vertex.json` | GCP | Output of `build_vertex_matrix.py`; can be dropped in as the `gcp` provider object | Script-generated |
 | `vertex_test.json` | GCP | Small smoke-test output from `--limit` (gitignored) | Script-generated |
 | `vertex-model-retirement.json` | GCP | Release/retirement dates and replacements for Gemini/Veo/Embedding models | Scraped from official docs |
+| `gcp-data-residency.json` | GCP | Per-model data residency scopes (US/EU multi-region + single regions) from Google's Data residency page, with each row resolved to its catalog model id | `build-gcp-data-residency.js` |
 | `azure-model-openai-ava.json` | Azure | Azure OpenAI model region availability (Global Standard / Data Zone / Regional) | Scraped from official docs |
 | `azure-model-others-ava.json` | Azure | Third-party/community model (Anthropic, Meta, Mistral, ...) serverless availability | Scraped from official docs |
 | `azure-model-retirement.json` | Azure | Azure Foundry model retirement schedule (lifecycle/retirement_date/replacement) | Scraped from official docs |
@@ -128,6 +129,7 @@ Each entry in `models[]`:
 | `lifecycle` | Optional: `"GA"` / `"Preview"` / `"Deprecated"` / `"Legacy"` / `"Retired"` / `"EOL"`. A badge only renders when this is set and isn't `"GA"` |
 | `retirementDate` | Optional retirement date shown alongside `lifecycle` (can also be free text, e.g. "No retirement date announced") |
 | `replacement` | Optional recommended-replacement text |
+| `dr` | Optional (GCP only today), list of data residency scope codes from the provider's `drScopes` (e.g. `["us","eu","asia-southeast1"]`); `[]` = listed on the residency page with no boundary ticked; absent = not listed |
 | `offer` | Optional (Azure only today), `{label, short, detail}` — marketplace availability badge |
 | `api` | Optional (AWS only today), `{rt: bool, mt: bool}` — Runtime API / Mantle API support |
 
@@ -184,6 +186,8 @@ Once it's done, splice `vertex.json` into `index.html` with `apply_update.js rep
 - <https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions#gemini-models> — release date, retirement date, and replacement model for Gemini / Gemini image / Veo / Embeddings models
 
 This is script-assisted rather than fully automated: fetch the doc page with `curl`, regex-extract every `<table>` and parse it row by row into structured JSON (a table's heading/section title determines its category), normalize dates to `YYYY-MM-DD`, and keep the raw text in a `*_note` field whenever a date can't be parsed exactly.
+
+**Vertex's data residency data** (`gcp-data-residency.json`) comes from <https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency> — the *Google models*, *Google Cloud partner model support* and *Google Cloud open model support* tables. A tick means ML processing for that model is guaranteed to stay inside that geographic boundary (the EU multi-region excludes the UK and Switzerland; a multi-region tick also covers calls to single-region endpoints inside it). `node build-gcp-data-residency.js <saved-page.html> gcp-data-residency.json` parses the tables and resolves each row to an `index.html` model id; `node update-gcp.js` then writes `drScopes` on the gcp provider and `dr` (list of scope codes) on matching models. Models the page doesn't list have no `dr` field and no residency commitment; rows whose model isn't in the Vertex catalog are reported as unmatched and skipped. The page's **Data residency** dropdown filters on `dr`.
 
 ### Azure Foundry
 

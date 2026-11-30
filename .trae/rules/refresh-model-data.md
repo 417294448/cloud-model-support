@@ -22,6 +22,7 @@
 | `caps[].full` | `providers[id].caps[k].full` | `PROVIDER_ZH[id].capFull[k]` | `capFullZh(k)` |
 | `capDefGroups` 描述 | `capDefGroups[].items[].full` | `PROVIDER_ZH[id].capDefFull[title.label]` | `capDefFullZh(label, full, title)` |
 | `capDefGroups` 标题 | `capDefGroups[].title` | `PROVIDER_ZH[id].capDefTitle[title]` | `capDefTitleZh(title)` |
+| `drScopes[].name`（GCP 数据驻留范围名） | `providers.gcp.drScopes[].name` | `PROVIDER_ZH.gcp.drScopeZh[name]` | `drName(code)` |
 
 新增云厂商时，必须同步补充 `PROVIDER_ZH[id]` 条目，至少包含 `subtitle`、`note`、`capFull`；使用 `capDefGroups` 时还要补充 `capDefFull` 与 `capDefTitle`。
 
@@ -45,7 +46,8 @@
 .claude/skills/refresh-model-data/scripts/extract_tables.js
 .claude/skills/refresh-model-data/scripts/fetch_doc.sh
 build_vertex_matrix.py
-update-gcp.js            # 仓库根目录，GCP 低 token 合并/打标/diff 一体脚本
+update-gcp.js            # 仓库根目录，GCP 低 token 合并/打标/数据驻留/note/diff 一体脚本
+build-gcp-data-residency.js  # 仓库根目录，解析官方 Data residency 页面（三张表）-> gcp-data-residency.json，并把每行映射到目录模型 id；遇到未知列/非勾选单元格会直接报错（说明页面结构变了）
 ```
 
 ## Token 优化（控制模型上下文消耗）
@@ -56,13 +58,14 @@ update-gcp.js            # 仓库根目录，GCP 低 token 合并/打标/diff �
 - **能用脚本一次完成就不用多个 `node -e` 内联步骤**：每个内联步骤的中间结果都会被下一步重读，且每次工具往返都重传整个对话
 - **后台长任务不要反复 `sleep`+`tail` 轮询**：harness 会在完成时通知，手动轮询每次都烧一整轮对话
 - **非平凡 JS 写进 `.js` 文件再 `node file.js`**，别用 `node -e` 内联（Windows 引号转义易错，失败要整个重发）
-- **GCP 优先用 `node update-gcp.js`**：把"打 lifecycle 标签 → 替换 gcp 块 → 生成 diff"合并成一条命令，stderr 只打 4 行摘要；产出与标准流程逐字节一致（已验证）
+- **GCP 优先用 `node update-gcp.js`**：把"打 lifecycle 标签 → 打数据驻留 → 替换 gcp 块并写回 note → 生成 diff"合并成一条命令，stderr 只打简短摘要（含未匹配的驻留行与缺失的 drScopeZh 提示）；产出与标准流程逐字节一致（已验证）
 
 ## 安全校验
 
 - 每次写入后 `apply_update.js validate <html>` 必须返回 `OK`
-- `apply_update.js replace-from-provider` 只会替换 `models`/`regions`/`groups`/`generated`，不会覆盖 `subtitle`/`caps`/`note`/`capDefGroups`
+- `apply_update.js replace-from-provider` 只会替换 `models`/`regions`/`groups`/`generated`，不会覆盖 `subtitle`/`caps`/`note`/`capDefGroups`/`drScopes`，但会整体替换 `models` 数组，因此每个模型的 `dr` 会丢失（`vertex.json` 不带它）。反过来，`update-gcp.js` 整块替换 gcp，会丢 `note`/`capDefGroups`——它现已自行写回 `note`（`capDefGroups` 不恢复）
 - 修改 `I18N` 或 `PROVIDER_ZH` 后，必须运行 `apply_update.js validate index.html` 确认内联 JS 语法正确
+- GCP 数据驻留范围（`models[].dr` + `drScopes`）：来源 <https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency>（`.cn` 会 302，用 `.com`）。流程：`fetch_doc.sh` 下载 → `node build-gcp-data-residency.js dr.html gcp-data-residency.json` → `node update-gcp.js`（读取该 JSON，打印已标注数量与文档中无页面对应的行）。标准 `replace-from-provider` 路径会丢掉每个模型的 `dr`（`note`/`drScopes` 保留），之后必须再跑 `node update-gcp.js vertex.json --html index-new.html`（幂等；它打印/写出的 diff 无意义，最终 `apply_update.js diff --out` 会覆盖同名文件）。若 `gcp-data-residency.json` 不存在，`update-gcp.js` 会沿用页面现有 `dr`/`drScopes`。语义：勾选 = 该模型的 ML 处理保证留在该地理边界内；EU 多区域不含英国与瑞士；US/EU 多区域的勾选也涵盖其内单区域端点的调用；页面未列出的模型不写 `dr`，`dr: []` = 已列出但无任何勾选。文档中无页面对应的行属正常（页面目录里没有这些模型），不要为了凑匹配而新增模型。出现新范围名时，需把中文名补到 `PROVIDER_ZH.gcp.drScopeZh`（脚本会打印 `[!] drScopeZh` 提示）；`update-gcp.js` 里的英文 `prov.note` 与 `PROVIDER_ZH.gcp.note` 必须同步。刷新完成后删除临时的 `dr.html`。最终汇报需写明带 `dr` 的模型数量和未匹配行，数量下降视为回归信号。文档名无法按通用规则映射到目录 id 时，在 `build-gcp-data-residency.js` 的 `ALIAS` 表补一行
 - GCP lifecycle 标签规则：精确 `retirement_date` + 非空 `replacement` → `Deprecated`，否则 → `Legacy`；「Retired models」段不打标。**例外**：`textembedding-gecko`（目录中仍为 `n=textembedding-gecko v=latest`）虽列于 Retired 段，仍需打 `Deprecated / 2025-05-24 / gemini-embedding-001`（用户 2026-08-23 确认；`update-gcp.js` 已内置此例外）
 - **提供了 `sa.json` 的 run，最终报告必须交代 GCP**：要么展示 GCP 的增删/变化，要么显式写"GCP 应请求刷新（已提供服务账号）但失败：<原因>"。报告只列 AWS/Azure、对 GCP 只字未提（而本次提供了 key）= 失败 run，不是范围限定。提供了且可用的服务账号绝不是跳过 GCP 的"合理 blocker"——blocker 理由只适用于凭据缺失/被拒的情形
 

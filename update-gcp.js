@@ -6,8 +6,11 @@
  *
  * 设计目标：低 token。脚本读全部大文件，stderr 只打印几行摘要，模型无需读原始数据。
  *
+ * 数据驻留范围：读取 gcp-data-residency.json（node build-gcp-data-residency.js <官方页面.html> 生成），
+ * 写入 provider.drScopes 与各模型的 dr；该文件不存在时沿用 index.html 里已有的 dr。
+ *
  * 用法：
- *   node update-gcp.js <vertex_new.json> [--html index.html] [--retirement vertex-model-retirement.json] [--dry-run]
+ *   node update-gcp.js <vertex_new.json> [--html index.html] [--retirement vertex-model-retirement.json] [--residency gcp-data-residency.json] [--dry-run]
  *
  * 流程（对应 2026-08-23 手工操作）：
  *   1. python build_vertex_matrix.py --service-account sa.json --output vertex_new.json
@@ -21,13 +24,14 @@ const { execSync } = require('child_process');
 // ---------- 参数 ----------
 const args = process.argv.slice(2);
 if (!args[0] || args.includes('-h') || args.includes('--help')) {
-  console.error('用法: node update-gcp.js <vertex_new.json> [--html index.html] [--retirement vertex-model-retirement.json] [--dry-run]');
+  console.error('用法: node update-gcp.js <vertex_new.json> [--html index.html] [--retirement vertex-model-retirement.json] [--residency gcp-data-residency.json] [--dry-run]');
   process.exit(args[0] ? 0 : 1);
 }
 const newFile = args[0];
 const opt = (name, dflt) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : dflt; };
 const htmlFile = opt('--html', 'index.html');
 const retFile = opt('--retirement', 'vertex-model-retirement.json');
+const resFile = opt('--residency', 'gcp-data-residency.json');
 const dryRun = args.includes('--dry-run');
 
 const err = (...a) => console.error(...a);
@@ -51,7 +55,7 @@ const html = fs.readFileSync(htmlFile, 'utf8');
 // 旧 provider：优先 git HEAD（未提交改动的真实基线），取不到则用当前 html
 let oldProv;
 try {
-  const headHtml = execSync('git show HEAD:' + htmlFile, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+  const headHtml = execSync('git show HEAD:' + htmlFile, { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] });
   oldProv = extractProvider(headHtml, 'gcp');
 } catch {
   oldProv = extractProvider(html, 'gcp');
@@ -88,6 +92,45 @@ let tagged = 0;
 for (const m of prov.models) {
   const info = lookup.get(m.n);
   if (info) { m.lifecycle = info.lifecycle; m.retirementDate = info.retirementDate; m.replacement = info.replacement; tagged++; }
+}
+
+// ---------- 页脚说明 ----------
+// build_vertex_matrix.py 不产出 note，整块替换会把它冲掉，因此由本脚本每次写回。
+prov.note = 'The <b>Deprecated</b> / <b>Legacy</b> tag shows Gemini model lifecycle status — see the <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions#gemini-models" target="_blank" rel="noopener">Model versions</a> page for retirement dates and replacement models. '
+  + '<b>Data residency</b> shows the geographic boundaries within which ML processing is guaranteed to stay, per the <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency" target="_blank" rel="noopener">Data residency</a> page; models not listed there have no published residency commitment.';
+
+// ---------- 数据驻留范围 ----------
+// 来源：gcp-data-residency.json（由 build-gcp-data-residency.js 解析官方页面生成）。
+// 输出：provider.drScopes=[{code,name}]（us/eu 多区域在前）；model.dr=[code]（仅文档有记录的模型；
+// 空数组=文档列出但没有任何勾选；字段缺失=文档未收录）。
+// 没有 resFile 时沿用当前 index.html 里已有的 dr，避免常规刷新把数据冲掉。
+let drInfo = null;
+if (fs.existsSync(resFile)) {
+  const dr = JSON.parse(fs.readFileSync(resFile, 'utf8'));
+  const codeOrder = [...dr.scopes.map(s => s.code)].sort((a, b) => (a === 'us' ? -1 : b === 'us' ? 1 : a === 'eu' ? -1 : b === 'eu' ? 1 : 0));
+  const byKey = new Map();
+  for (const row of dr.models) for (const x of row.match) {
+    const k = x.g + '|' + x.n;
+    const set = byKey.get(k) || new Set();
+    row.residency.forEach(c => set.add(c));
+    byKey.set(k, set);
+  }
+  const have = new Set(prov.models.map(m => m.g + '|' + m.n));
+  for (const m of prov.models) {
+    const set = byKey.get(m.g + '|' + m.n);
+    if (set) m.dr = codeOrder.filter(c => set.has(c));
+  }
+  prov.drScopes = codeOrder.map(c => ({ code: c, name: dr.scopes.find(s => s.code === c).name }));
+  const unmatched = dr.models.filter(r => !r.match.some(x => have.has(x.g + '|' + x.n)));
+  // 中文名在页面内联 JS 的 PROVIDER_ZH.gcp.drScopeZh 里，新出现的范围需要手工补一条
+  const zhMap = (html.match(/drScopeZh:\{([^}]*)\}/) || [, ''])[1];
+  const noZh = prov.drScopes.map(s => s.name).filter(n => !zhMap.includes(JSON.stringify(n) + ':'));
+  drInfo = { rows: dr.models.length, matched: prov.models.filter(m => m.dr).length, unmatched, noZh };
+} else {
+  const cur = extractProvider(html, 'gcp');
+  const byKey = new Map(cur.models.filter(m => m.dr).map(m => [m.g + '|' + m.n, m.dr]));
+  for (const m of prov.models) { const d = byKey.get(m.g + '|' + m.n); if (d) m.dr = d; }
+  if (cur.drScopes) prov.drScopes = cur.drScopes;
 }
 
 // ---------- 字符串局部替换 index.html 中的 gcp provider 块 ----------
@@ -140,7 +183,7 @@ function genDiff(oldG, newG) {
     if (lost.length) sp.push(`-${lost.length} region(s) lost (${lost.join(', ')})`);
     if (sup.length) sp.push(`${sup.length} region(s) changed support: ${sup.join('; ')}`);
     if (sp.length) lines.push(`s: ${sp.join('; ')}`);
-    for (const f of ['lifecycle', 'retirementDate', 'replacement']) {
+    for (const f of ['lifecycle', 'retirementDate', 'replacement', 'dr']) {
       const ov = om[f] === undefined ? null : om[f];
       const nv = nm[f] === undefined ? null : nm[f];
       if (JSON.stringify(ov) !== JSON.stringify(nv)) lines.push(`${f}: ${JSON.stringify(ov)} -> ${JSON.stringify(nv)}`);
@@ -185,4 +228,9 @@ err(`[gcp] generated ${oldProv.generated} -> ${prov.generated} | models ${oldPro
 err(`[gcp] added ${diff.added.length} | removed ${diff.removed.length} | changed ${diff.changed.length} | tagged ${tagged} (Deprecated ${dep} / Legacy ${leg})`);
 if (diff.added.length) err('  + ' + diff.added.map(lab).join(', '));
 if (diff.removed.length) err('  - ' + diff.removed.map(lab).join(', '));
+if (drInfo) {
+  err(`[gcp] data residency: 文档 ${drInfo.rows} 行 -> 页面 ${drInfo.matched} 个模型已标注 | 文档中无页面对应 ${drInfo.unmatched.length}`);
+  if (drInfo.unmatched.length) err('  ? ' + drInfo.unmatched.map(r => r.name).join(' / '));
+  if (drInfo.noZh.length) err('  [!] drScopeZh 缺中文名，请补到 index.html 的 PROVIDER_ZH.gcp.drScopeZh: ' + drInfo.noZh.join(', '));
+}
 err(dryRun ? '[dry-run] 完成' : `[done] 已更新 ${htmlFile}，diff -> ${diffPath}`);

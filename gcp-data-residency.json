@@ -1,0 +1,1214 @@
+{
+  "source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency",
+  "scopes": [
+    {
+      "code": "us",
+      "name": "US multi-region"
+    },
+    {
+      "code": "eu",
+      "name": "EU multi-region"
+    },
+    {
+      "code": "southamerica-east1",
+      "name": "Brazil"
+    },
+    {
+      "code": "northamerica-northeast1",
+      "name": "Canada"
+    },
+    {
+      "code": "europe-west9",
+      "name": "France"
+    },
+    {
+      "code": "europe-west3",
+      "name": "Germany"
+    },
+    {
+      "code": "europe-west4",
+      "name": "Netherlands"
+    },
+    {
+      "code": "europe-west2",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "australia-southeast1",
+      "name": "Australia"
+    },
+    {
+      "code": "asia-south1",
+      "name": "India"
+    },
+    {
+      "code": "asia-northeast1",
+      "name": "Japan"
+    },
+    {
+      "code": "asia-southeast1",
+      "name": "Singapore"
+    },
+    {
+      "code": "asia-northeast3",
+      "name": "South Korea"
+    },
+    {
+      "code": "europe-west1",
+      "name": "Belgium"
+    },
+    {
+      "code": "asia-east1",
+      "name": "Taiwan"
+    }
+  ],
+  "models": [
+    {
+      "category": "google",
+      "name": "Gemini 4 Neon",
+      "ids": [
+        "gemini-4-neon"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-neon"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 4 Neon for cyber",
+      "ids": [
+        "gemini-4-neon-cyber-permissive"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-neon-cyber-permissive"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 4 Hydrogen",
+      "ids": [
+        "gemini-4-hydrogen"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-hydrogen"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 4 Carbon",
+      "ids": [
+        "gemini-4-carbon"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-carbon"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 4 Argon",
+      "ids": [
+        "gemini-4-argon"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west2",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-argon"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 4 Argon Cyber Permissive",
+      "ids": [
+        "gemini-4-argon-cyber-permissive"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-4-argon-cyber-permissive"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.8 Live",
+      "ids": [
+        "gemini-3.8-live"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.8-live"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.8 Flash",
+      "ids": [
+        "gemini-3.8-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "asia-northeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.8-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.8 Flash Cyber",
+      "ids": [
+        "gemini-3.8-flash-cyber"
+      ],
+      "annotation": null,
+      "residency": [
+        "us"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.8-flash-cyber"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.7 Flash",
+      "ids": [
+        "gemini-3.7-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.7-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.6 Flash",
+      "ids": [
+        "gemini-3.6-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.6-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.5 Flash-Lite",
+      "ids": [
+        "gemini-3.5-flash-lite"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-south1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.5 Flash",
+      "ids": [
+        "gemini-3.5-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "europe-west3",
+        "europe-west2",
+        "australia-southeast1",
+        "asia-south1",
+        "asia-northeast1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.5-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.5 Transcribe",
+      "ids": [
+        "gemini-3.5-transcribe",
+        "gemini-3.5-transcribe-live"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.5-transcribe"
+        },
+        {
+          "g": "Google",
+          "n": "gemini-3.5-transcribe-live"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.1 Flash Image",
+      "ids": [
+        "gemini-3.1-flash-image"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.1-flash-image"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 3.1 Flash-Lite",
+      "ids": [
+        "gemini-3.1-flash-lite"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Flash Live API Native Audio",
+      "ids": [
+        "gemini-live-2.5-flash-native-audio"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-live-2.5-flash-native-audio"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Flash, 128k",
+      "ids": [
+        "gemini-2.5-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "southamerica-east1",
+        "northamerica-northeast1",
+        "europe-west9",
+        "europe-west3",
+        "europe-west2",
+        "australia-southeast1",
+        "asia-south1",
+        "asia-northeast1",
+        "asia-southeast1",
+        "asia-northeast3"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Flash, 1M",
+      "ids": [
+        "gemini-2.5-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Flash Image",
+      "ids": [
+        "gemini-2.5-flash-image"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash-image"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Flash-Lite",
+      "ids": [
+        "gemini-2.5-flash-lite"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Pro, 1M",
+      "ids": [
+        "gemini-2.5-pro"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-pro"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini 2.5 Pro, 64k",
+      "ids": [
+        "gemini-2.5-pro"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "asia-northeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-pro"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Tuning for Gemini 2.5 Flash",
+      "ids": [
+        "gemini-2.5-flash"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Tuning for Gemini 2.5 Flash-Lite",
+      "ids": [
+        "gemini-2.5-flash-lite"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-flash-lite"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Tuning for Gemini 2.5 Pro",
+      "ids": [
+        "gemini-2.5-pro"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-2.5-pro"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini Embeddings",
+      "ids": [
+        "gemini-embedding-001"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-embedding-001"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Gemini Embedding 2",
+      "ids": [
+        "gemini-embedding-2"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemini-embedding-2"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Chirp 2: Transcription",
+      "ids": [
+        "chirp_2"
+      ],
+      "annotation": null,
+      "residency": [
+        "europe-west4",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "chirp-2"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Chirp 3: Transcription",
+      "ids": [
+        "chirp_3"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-northeast1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "chirp-3"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Chirp 3: HD Voices",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west9",
+        "asia-northeast1",
+        "asia-southeast1"
+      ],
+      "match": []
+    },
+    {
+      "category": "google",
+      "name": "Chirp 3: Instant Custom Voice",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west9",
+        "asia-northeast1",
+        "asia-southeast1"
+      ],
+      "match": []
+    },
+    {
+      "category": "google",
+      "name": "Embeddings for Multimodal",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "multimodalembedding"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Embeddings for Text",
+      "ids": [
+        "text-embedding-004"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "europe-west2",
+        "australia-southeast1",
+        "asia-northeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "text-embedding-004"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Embeddings for Text",
+      "ids": [
+        "text-embedding-005"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-south1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "text-embedding-005"
+        }
+      ]
+    },
+    {
+      "category": "google",
+      "name": "Embeddings for Text",
+      "ids": [
+        "text-multilingual-embedding-002"
+      ],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "northamerica-northeast1",
+        "europe-west2",
+        "asia-northeast1"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "text-multilingual-embedding-002"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Haiku 5.5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-haiku-5-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Opus 5.5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-5-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Sonnet 5.5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-sonnet-5-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Sonnet 5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-sonnet-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Opus 5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude Fable 5.2 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-fable-5-2"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Fable 5.1 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-fable-5-1"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Fable 5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-fable-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Haiku 4.5 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-haiku-4-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude Opus 4.5 on Google Cloud",
+      "ids": [],
+      "annotation": "deprecated",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-4-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Opus 4.8 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-4-8"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Opus 4.7 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-4-7"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Opus 4.6 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-opus-4-6"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude Sonnet 4.5 on Google Cloud",
+      "ids": [],
+      "annotation": "deprecated",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-sonnet-4-5"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Anthropic's Claude Sonnet 4.6 on Google Cloud",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-sonnet-4-6"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude 3.5 Haiku on Google Cloud",
+      "ids": [],
+      "annotation": "deprecated",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-3-5-haiku"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude 3 Haiku on Google Cloud",
+      "ids": [],
+      "annotation": "deprecated",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1",
+        "asia-southeast1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-3-haiku"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Anthropic's Claude 3.7 Sonnet on Google Cloud",
+      "ids": [],
+      "annotation": "deprecated",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west1"
+      ],
+      "match": [
+        {
+          "g": "Anthropic",
+          "n": "claude-3-7-sonnet"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Codestral 2",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west4"
+      ],
+      "match": [
+        {
+          "g": "Mistral AI",
+          "n": "codestral-2"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Mistral Medium 3",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us",
+        "eu",
+        "europe-west4"
+      ],
+      "match": [
+        {
+          "g": "Mistral AI",
+          "n": "mistral-medium-3"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Mistral OCR",
+      "ids": [],
+      "annotation": "25.05",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west4"
+      ],
+      "match": [
+        {
+          "g": "Mistral AI",
+          "n": "mistral-ocr-2505"
+        }
+      ]
+    },
+    {
+      "category": "partner",
+      "name": "Mistral Small 3.1",
+      "ids": [],
+      "annotation": "25.03",
+      "residency": [
+        "us",
+        "eu",
+        "europe-west4"
+      ],
+      "match": [
+        {
+          "g": "Mistral AI",
+          "n": "mistral-small-2503"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "DeepSeek-V4.1-Flash",
+      "ids": [],
+      "annotation": null,
+      "residency": [],
+      "match": [
+        {
+          "g": "DeepSeek",
+          "n": "deepseek-v4.1-flash-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "DeepSeek-V4.1-Flash-1017",
+      "ids": [],
+      "annotation": null,
+      "residency": [],
+      "match": [
+        {
+          "g": "DeepSeek",
+          "n": "deepseek-v4.1-flash-1017-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "Gemma 4 26B A4B IT",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us"
+      ],
+      "match": [
+        {
+          "g": "Google",
+          "n": "gemma-4-26b-a4b-it-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "GLM 5.2",
+      "ids": [],
+      "annotation": null,
+      "residency": [],
+      "match": [
+        {
+          "g": "Z.AI",
+          "n": "glm-5.2-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "gpt-oss 120B",
+      "ids": [],
+      "annotation": null,
+      "residency": [
+        "us"
+      ],
+      "match": [
+        {
+          "g": "OpenAI",
+          "n": "gpt-oss-120b-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "Llama 4 Maverick 17B-128E",
+      "ids": [],
+      "annotation": "Preview",
+      "residency": [
+        "us"
+      ],
+      "match": [
+        {
+          "g": "Meta",
+          "n": "llama-4-maverick-17b-128e-instruct-maas"
+        }
+      ]
+    },
+    {
+      "category": "open",
+      "name": "Llama 4 Scout 17B-16E",
+      "ids": [],
+      "annotation": "Preview",
+      "residency": [
+        "us"
+      ],
+      "match": []
+    }
+  ]
+}
