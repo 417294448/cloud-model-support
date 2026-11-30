@@ -1,0 +1,17 @@
+Diff: index.html -> index-new.html
+
+=== aws ===
+  generated: 2026-11-26 -> 2026-11-30
+  models: 146 -> 146
+  changed (1):
+    ~ [Luma] Ray V2:0
+        api: null -> {"rt":true,"mt":false}
+
+=== azure ===
+  generated: 2026-11-26 -> 2026-11-30
+  models: 171 -> 171
+  changed (0):
+
+=== gcp ===
+  models: 287 -> 287
+  changed (0):
