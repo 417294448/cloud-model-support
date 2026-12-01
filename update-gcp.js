@@ -99,6 +99,43 @@ for (const m of prov.models) {
 prov.note = 'The <b>Deprecated</b> / <b>Legacy</b> tag shows Gemini model lifecycle status — see the <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions#gemini-models" target="_blank" rel="noopener">Model versions</a> page for retirement dates and replacement models. '
   + '<b>Data residency</b> shows the geographic boundaries within which ML processing is guaranteed to stay, per the <a href="https://docs.cloud.google.com/gemini-enterprise-agent-platform/resources/data-residency" target="_blank" rel="noopener">Data residency</a> page; models not listed there have no published residency commitment.';
 
+// ---------- 部署类型说明卡片 ----------
+// 与 caps 的颜色一致；build_vertex_matrix.py 不产出 capDefGroups，同样由本脚本每次写回。
+// 中文在页面内联 JS 的 PROVIDER_ZH.gcp.capDefFull / capDefTitle。
+const GCP_CAPDEF_GROUPS = [
+  {
+    title: 'Deployment type',
+    items: [
+      {
+        label: 'Managed API',
+        color: '#3fb950',
+        full: 'Google-hosted serverless API — call the model directly, no infrastructure to run or scale. Pay per use (e.g. per token). Gemini, Claude, Grok and other Model-as-a-Service models.',
+      },
+      {
+        label: 'Self-deploy',
+        color: '#f0a132',
+        full: 'You deploy the model to your own Vertex AI endpoint on GPU/TPU — you pick the machine type and region, manage scaling, and pay for compute while it runs. Region shown = catalog presence, not capacity.',
+      },
+    ],
+  },
+  {
+    title: 'Region vs data residency',
+    items: [
+      {
+        label: 'Region',
+        color: '#58a6ff',
+        full: 'Where the model is listed in the Vertex AI catalog (probed per region). It does not mean requests are processed there, nor that capacity is available.',
+      },
+      {
+        label: 'Data residency',
+        color: '#1f6feb',
+        full: "Google's commitment that ML processing stays inside a geographic boundary (a country, or the US/EU multi-region). Models not on Google's residency page have no published commitment.",
+      },
+    ],
+  },
+];
+prov.capDefGroups = GCP_CAPDEF_GROUPS;
+
 // ---------- 数据驻留范围 ----------
 // 来源：gcp-data-residency.json（由 build-gcp-data-residency.js 解析官方页面生成）。
 // 输出：provider.drScopes=[{code,name}]（us/eu 多区域在前）；model.dr=[code]（仅文档有记录的模型；
