@@ -682,7 +682,7 @@
     },
     {
       "category": "google",
-      "name": "Embeddings for Text",
+      "name": "Embeddings for Text (004)",
       "ids": [
         "text-embedding-004"
       ],
@@ -704,7 +704,7 @@
     },
     {
       "category": "google",
-      "name": "Embeddings for Text",
+      "name": "Embeddings for Text (005)",
       "ids": [
         "text-embedding-005"
       ],
@@ -723,7 +723,7 @@
     },
     {
       "category": "google",
-      "name": "Embeddings for Text",
+      "name": "Embeddings for Text (Multilingual)",
       "ids": [
         "text-multilingual-embedding-002"
       ],

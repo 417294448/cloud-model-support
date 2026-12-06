@@ -1,0 +1,37 @@
+Diff: index.html -> index-new.html
+
+=== aws ===
+  generated: 2026-11-30 -> 2026-12-06
+  models: 146 -> 151
+  added (5): [Amazon] Amazon Ergo-1.0, [OpenAI] Daybreak Red: GPT-6 Cyber, [OpenAI] Daybreak Blue: GPT-6 Sol, [OpenAI] Daybreak Blue: GPT-6 Luna, [Z.AI] GLM 5.4
+  changed (5):
+    ~ [Anthropic] Claude Sonnet 4.5
+        retirementDate: "2027-04-08" -> "2027-04-27"
+    ~ [Anthropic] Claude 3 Haiku
+        retirementDate: "2026-09-10" -> "2026-11-27"
+    ~ [Anthropic] Claude 3 Sonnet
+        retirementDate: "2026-11-13" -> "2026-11-27"
+    ~ [Meta] Llama 3 70B Instruct
+        retirementDate: "2027-03-30" -> "2027-05-09"
+    ~ [Meta] Llama 3 8B Instruct
+        retirementDate: "2027-03-30" -> "2027-05-09"
+
+=== azure ===
+  generated: 2026-11-30 -> 2026-12-06
+  models: 171 -> 167
+  removed (4): [OpenAI] codex-mini (2025-05-16), [OpenAI] o3-deep-research (2025-06-26), [OpenAI] o3-pro (2025-06-10), [OpenAI] sora-2 (2025-12-08)
+  changed (5):
+    ~ [OpenAI] gpt-live-1 (2026-09-10)
+        s: 3 region(s) changed support: centralus: [Std·G] -> [Std·G,Std·D]; eastus2: [Std·G] -> [Std·G,Std·D]; westus3: [Std·G] -> [Std·G,Std·D]
+    ~ [OpenAI] o1 (2024-12-17)
+        s: 25 region(s) changed support: brazilsouth: [Std·G,Prov·G] -> [Prov·G]; canadaeast: [Std·G,Prov·G] -> [Prov·G]; centralus: [Std·G,Std·D,Prov·G] -> [Prov·G]; eastus: [Std·G,Std·D,Std·R,Prov·G,Prov·D] -> [Prov·G,Prov·D]; eastus2: [Std·G,Std·D,Std·R,Prov·G,Prov·D] -> [Prov·G,Prov·D]; ...
+    ~ [OpenAI] o3 (2025-04-16)
+        s: 26 region(s) changed support: brazilsouth: [Std·G,Prov·G,Bat·G] -> [Prov·G,Bat·G]; canadaeast: [Std·G,Prov·G,Bat·G] -> [Prov·G,Bat·G]; centralus: [Std·G,Std·D,Prov·G,Bat·G,Bat·D] -> [Prov·G,Bat·G,Bat·D]; eastus: [Std·G,Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; eastus2: [Std·G,Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; ...
+    ~ [OpenAI] o3-mini (2025-01-31)
+        s: 25 region(s) changed support: brazilsouth: [Std·G,Prov·G,Bat·G] -> [Prov·G,Bat·G]; canadaeast: [Std·G,Prov·G,Prov·R,Bat·G] -> [Prov·G,Prov·R,Bat·G]; centralus: [Std·G,Std·D,Prov·G,Bat·G,Bat·D] -> [Prov·G,Bat·G,Bat·D]; eastus: [Std·G,Std·D,Prov·G,Prov·D,Bat·G,Bat·D] -> [Prov·G,Prov·D,Bat·G,Bat·D]; eastus2: [Std·G,Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; ...
+    ~ [OpenAI] o4-mini (2025-04-16)
+        s: 26 region(s) changed support: brazilsouth: [Std·G,Prov·G,Bat·G] -> [Prov·G,Bat·G]; canadaeast: [Std·G,Prov·G,Bat·G] -> [Prov·G,Bat·G]; centralus: [Std·G,Std·D,Prov·G,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·R,Bat·G,Bat·D]; eastus: [Std·G,Std·D,Std·R,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; eastus2: [Std·G,Std·D,Std·R,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; ...
+
+=== gcp ===
+  models: 287 -> 287
+  changed (0):

@@ -9,22 +9,6 @@
           "tabs": {
             "Americas": [
               {
-                "model": "codex-mini",
-                "version": "2025-05-16",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadacentral": false,
-                  "canadaeast": false,
-                  "centralus": true,
-                  "eastus": false,
-                  "eastus2": true,
-                  "northcentralus": false,
-                  "southcentralus": false,
-                  "westus": false,
-                  "westus3": false
-                }
-              },
-              {
                 "model": "computer-use-preview",
                 "version": "2025-03-11",
                 "regions": {
@@ -1126,118 +1110,6 @@
                   "southcentralus": true,
                   "westus": true,
                   "westus3": true
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "brazilsouth": true,
-                  "canadacentral": false,
-                  "canadaeast": true,
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "brazilsouth": true,
-                  "canadacentral": false,
-                  "canadaeast": true,
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o3-deep-research",
-                "version": "2025-06-26",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadacentral": false,
-                  "canadaeast": false,
-                  "centralus": false,
-                  "eastus": false,
-                  "eastus2": false,
-                  "northcentralus": false,
-                  "southcentralus": false,
-                  "westus": true,
-                  "westus3": false
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "brazilsouth": true,
-                  "canadacentral": false,
-                  "canadaeast": true,
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o3-pro",
-                "version": "2025-06-10",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadacentral": false,
-                  "canadaeast": false,
-                  "centralus": true,
-                  "eastus": false,
-                  "eastus2": true,
-                  "northcentralus": false,
-                  "southcentralus": false,
-                  "westus": false,
-                  "westus3": false
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "brazilsouth": true,
-                  "canadacentral": false,
-                  "canadaeast": true,
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "sora-2",
-                "version": "2025-12-08",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadacentral": false,
-                  "canadaeast": false,
-                  "centralus": false,
-                  "eastus": false,
-                  "eastus2": true,
-                  "northcentralus": false,
-                  "southcentralus": false,
-                  "westus": false,
-                  "westus3": false
                 }
               },
               {
@@ -1291,24 +1163,6 @@
             ],
             "Europe": [
               {
-                "model": "codex-mini",
-                "version": "2025-05-16",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "italynorth": false,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "switzerlandwest": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
                 "model": "computer-use-preview",
                 "version": "2025-03-11",
                 "regions": {
@@ -2512,132 +2366,6 @@
                   "switzerlandwest": true,
                   "uksouth": true,
                   "westeurope": true
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": true,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": true,
-                  "switzerlandwest": false,
-                  "uksouth": true,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": true,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": true,
-                  "switzerlandwest": false,
-                  "uksouth": true,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o3-deep-research",
-                "version": "2025-06-26",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "italynorth": false,
-                  "northeurope": false,
-                  "norwayeast": true,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": false,
-                  "switzerlandnorth": false,
-                  "switzerlandwest": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": true,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": true,
-                  "switzerlandwest": false,
-                  "uksouth": true,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o3-pro",
-                "version": "2025-06-10",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "italynorth": false,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "switzerlandwest": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": true,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": true,
-                  "switzerlandwest": false,
-                  "uksouth": true,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "sora-2",
-                "version": "2025-12-08",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "italynorth": false,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "switzerlandwest": false,
-                  "uksouth": false,
-                  "westeurope": false
                 }
               },
               {
@@ -3313,50 +3041,6 @@
                 }
               },
               {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "australiaeast": true,
-                  "japaneast": true,
-                  "koreacentral": true,
-                  "southeastasia": false,
-                  "southindia": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "australiaeast": true,
-                  "japaneast": true,
-                  "koreacentral": true,
-                  "southeastasia": true,
-                  "southindia": true
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "australiaeast": true,
-                  "japaneast": true,
-                  "koreacentral": true,
-                  "southeastasia": false,
-                  "southindia": true
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "australiaeast": true,
-                  "japaneast": true,
-                  "koreacentral": true,
-                  "southeastasia": true,
-                  "southindia": true
-                }
-              },
-              {
                 "model": "text-embedding-3-large",
                 "version": "1",
                 "regions": {
@@ -3866,38 +3550,6 @@
               {
                 "model": "model-router",
                 "version": "2025-11-18",
-                "regions": {
-                  "southafricanorth": true,
-                  "uaenorth": true
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "southafricanorth": true,
-                  "uaenorth": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "southafricanorth": true,
-                  "uaenorth": true
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "southafricanorth": true,
-                  "uaenorth": true
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
                 "regions": {
                   "southafricanorth": true,
                   "uaenorth": true
@@ -7148,6 +6800,19 @@
                 }
               },
               {
+                "model": "gpt-live-1",
+                "version": "2026-09-10",
+                "regions": {
+                  "centralus": true,
+                  "eastus": false,
+                  "eastus2": true,
+                  "northcentralus": false,
+                  "southcentralus": false,
+                  "westus": false,
+                  "westus3": true
+                }
+              },
+              {
                 "model": "gpt-realtime-1.5",
                 "version": "2026-02-23",
                 "regions": {
@@ -7202,58 +6867,6 @@
               {
                 "model": "model-router",
                 "version": "2025-11-18",
-                "regions": {
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "centralus": true,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
                 "regions": {
                   "centralus": true,
                   "eastus": true,
@@ -7782,70 +7395,6 @@
                   "spaincentral": true,
                   "swedencentral": true,
                   "switzerlandnorth": true,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o3",
-                "version": "2025-04-16",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o3-mini",
-                "version": "2025-01-31",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "westeurope": true
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "francecentral": true,
-                  "germanywestcentral": true,
-                  "italynorth": true,
-                  "northeurope": false,
-                  "norwayeast": false,
-                  "polandcentral": true,
-                  "spaincentral": true,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
                   "westeurope": true
                 }
               },
@@ -8577,51 +8126,6 @@
                 }
               },
               {
-                "model": "gpt-5.6-sol",
-                "version": "2026-07-09",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadaeast": false,
-                  "centralus": false,
-                  "eastus": false,
-                  "eastus2": false,
-                  "northcentralus": false,
-                  "southcentralus": false,
-                  "westus": false,
-                  "westus3": false
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadaeast": false,
-                  "centralus": false,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "brazilsouth": false,
-                  "canadaeast": false,
-                  "centralus": false,
-                  "eastus": true,
-                  "eastus2": true,
-                  "northcentralus": true,
-                  "southcentralus": true,
-                  "westus": true,
-                  "westus3": true
-                }
-              },
-              {
                 "model": "text-embedding-3-large",
                 "version": "1",
                 "regions": {
@@ -8834,51 +8338,6 @@
                 }
               },
               {
-                "model": "gpt-5.6-sol",
-                "version": "2026-07-09",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": false,
-                  "switzerlandnorth": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
-                "model": "o1",
-                "version": "2024-12-17",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
-                "model": "o4-mini",
-                "version": "2025-04-16",
-                "regions": {
-                  "francecentral": false,
-                  "germanywestcentral": false,
-                  "norwayeast": false,
-                  "polandcentral": false,
-                  "spaincentral": false,
-                  "swedencentral": true,
-                  "switzerlandnorth": false,
-                  "uksouth": false,
-                  "westeurope": false
-                }
-              },
-              {
                 "model": "text-embedding-3-large",
                 "version": "1",
                 "regions": {
@@ -9049,14 +8508,6 @@
               }
             ],
             "Middle East and Africa": [
-              {
-                "model": "gpt-5.6-sol",
-                "version": "2026-07-09",
-                "regions": {
-                  "southafricanorth": false,
-                  "uaenorth": false
-                }
-              },
               {
                 "model": "text-embedding-3-large",
                 "version": "1",
