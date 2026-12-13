@@ -2,8 +2,16 @@ const fs = require('fs');
 const ENDPOINTS_HTML = '/tmp/aws-endpoints.html';
 const ENDPOINTS_SOURCE = 'https://docs.aws.amazon.com/bedrock/latest/userguide/models-endpoint-availability.html';
 
+// The endpoints page and the region-compatibility page disagree on a few names;
+// normalize to whatever the region page (i.e. index.html's models[]) uses so the
+// api patch lands on an existing model instead of being reported as unmatched.
+const PROVIDER_NORMALIZE = {
+  'Luma AI': 'Luma'
+};
+
 const NAME_NORMALIZE = {
-  'Anthropic|Claude 3.5 Sonnet v2': 'Claude 3.5 Sonnet V2:0'
+  'Anthropic|Claude 3.5 Sonnet v2': 'Claude 3.5 Sonnet V2:0',
+  'Luma AI|Ray2': 'Ray V2:0'
 };
 
 function cellText(c) {
@@ -100,7 +108,7 @@ function parseEndpoints() {
         card_url: cardMatch ? toAbsoluteCard(cardMatch[1]) : null
       });
     }
-    providers.push({ provider: t.headingBefore, models });
+    providers.push({ provider: PROVIDER_NORMALIZE[t.headingBefore] || t.headingBefore, models });
   }
 
   return { source: ENDPOINTS_SOURCE, providers, issues };

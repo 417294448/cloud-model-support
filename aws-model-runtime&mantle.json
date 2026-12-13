@@ -25,7 +25,7 @@
           "model_name": "Amazon Ergo-1.0",
           "bedrock_runtime": true,
           "bedrock_mantle": false,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
         },
         {
           "model_name": "Amazon Nova Multimodal Embeddings",
@@ -344,10 +344,10 @@
       ]
     },
     {
-      "provider": "Luma AI",
+      "provider": "Luma",
       "models": [
         {
-          "model_name": "Ray2",
+          "model_name": "Ray V2:0",
           "bedrock_runtime": true,
           "bedrock_mantle": false,
           "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-luma-ai-ray2.html"
@@ -602,13 +602,13 @@
           "model_name": "GPT-6.2 Astra",
           "bedrock_runtime": true,
           "bedrock_mantle": true,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-astra.html"
         },
         {
           "model_name": "GPT-6.2 Sol",
           "bedrock_runtime": true,
           "bedrock_mantle": true,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-2-sol.html"
         },
         {
           "model_name": "GPT-6.1 Sol",
@@ -638,19 +638,19 @@
           "model_name": "Daybreak Red: GPT-6 Cyber",
           "bedrock_runtime": true,
           "bedrock_mantle": true,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html"
         },
         {
           "model_name": "Daybreak Blue: GPT-6 Sol",
           "bedrock_runtime": true,
           "bedrock_mantle": true,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-sol.html"
         },
         {
           "model_name": "Daybreak Blue: GPT-6 Luna",
           "bedrock_runtime": true,
           "bedrock_mantle": true,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-6-luna.html"
         },
         {
           "model_name": "GPT-5.6 Sol",
@@ -968,7 +968,7 @@
           "model_name": "GLM 5.4",
           "bedrock_runtime": true,
           "bedrock_mantle": false,
-          "card_url": null
+          "card_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-zai-glm-5-4.html"
         }
       ]
     }

@@ -66,42 +66,42 @@
           "version": "2025-03-20",
           "lifecycle": "GA",
           "retirement_date": "2027-01-20",
-          "replacement": null
+          "replacement": "gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
         },
         {
           "model": "gpt-4o-mini-transcribe",
           "version": "2025-12-15",
           "lifecycle": "GA",
           "retirement_date": "2027-06-15",
-          "replacement": null
+          "replacement": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
         },
         {
           "model": "gpt-4o-mini-tts",
           "version": "2025-03-20",
           "lifecycle": "Preview",
           "retirement_date": "2027-01-20",
-          "replacement": null
+          "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
         },
         {
           "model": "gpt-4o-mini-tts",
           "version": "2025-12-15",
           "lifecycle": "GA",
           "retirement_date": "2027-06-15",
-          "replacement": null
+          "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
         },
         {
           "model": "gpt-4o-transcribe",
           "version": "2025-03-20",
           "lifecycle": "GA",
           "retirement_date": "2027-02-26",
-          "replacement": null
+          "replacement": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
         },
         {
           "model": "gpt-4o-transcribe-diarize",
           "version": "2025-10-15",
           "lifecycle": "GA",
           "retirement_date": "2027-04-15",
-          "replacement": null
+          "replacement": "Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 5 (with diarization enabled)"
         },
         {
           "model": "gpt-5",
@@ -283,7 +283,7 @@
           "version": "2025-08-28",
           "lifecycle": "GA",
           "retirement_date": "2027-03-02",
-          "replacement": null
+          "replacement": "gpt-audio-1.5"
         },
         {
           "model": "gpt-audio-1.5",
@@ -297,14 +297,14 @@
           "version": "2025-10-06",
           "lifecycle": "GA",
           "retirement_date": "2027-04-06",
-          "replacement": null
+          "replacement": "gpt-audio-1.5"
         },
         {
           "model": "gpt-audio-mini",
           "version": "2025-12-15",
           "lifecycle": "GA",
           "retirement_date": "2027-06-15",
-          "replacement": null
+          "replacement": "gpt-audio-1.5"
         },
         {
           "model": "gpt-chat-latest",
@@ -388,7 +388,7 @@
           "version": "2026-09-10",
           "lifecycle": "GA",
           "retirement_date": "2027-09-10",
-          "replacement": null
+          "replacement": "gpt-live-1.1"
         },
         {
           "model": "gpt-live-transcribe",
@@ -402,14 +402,14 @@
           "version": "2025-08-28",
           "lifecycle": "GA",
           "retirement_date": "2027-03-02",
-          "replacement": null
+          "replacement": "gpt-realtime-2.1"
         },
         {
           "model": "gpt-realtime-1.5",
           "version": "2026-02-23",
           "lifecycle": "GA",
           "retirement_date": "2027-08-24",
-          "replacement": null
+          "replacement": "gpt-realtime-2.1"
         },
         {
           "model": "gpt-realtime-2",
@@ -437,14 +437,14 @@
           "version": "2025-10-06",
           "lifecycle": "GA",
           "retirement_date": "2027-04-06",
-          "replacement": null
+          "replacement": "gpt-realtime-2.1-mini"
         },
         {
           "model": "gpt-realtime-mini",
           "version": "2025-12-15",
           "lifecycle": "GA",
           "retirement_date": "2027-06-15",
-          "replacement": null
+          "replacement": "gpt-realtime-2.1-mini"
         },
         {
           "model": "gpt-realtime-translate",
@@ -548,22 +548,22 @@
           "model": "tts",
           "version": "001",
           "lifecycle": "Preview",
-          "retirement_date": "2026-12-15",
-          "replacement": null
+          "retirement_date": "2027-01-20",
+          "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
         },
         {
           "model": "tts-hd",
           "version": "001",
           "lifecycle": "GA",
-          "retirement_date": "2026-12-15",
-          "replacement": null
+          "retirement_date": "2027-01-20",
+          "replacement": "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
         },
         {
           "model": "whisper",
           "version": "001",
           "lifecycle": "GA",
-          "retirement_date": "2026-12-15",
-          "replacement": null
+          "retirement_date": "2027-02-26",
+          "replacement": "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech"
         }
       ]
     },
@@ -608,22 +608,22 @@
         {
           "model": "Cohere-Embed-V5-Fast",
           "version": "1",
-          "lifecycle": "Preview",
-          "retirement_date": "2027-01-23",
+          "lifecycle": "GA",
+          "retirement_date": "2027-08-10",
           "replacement": null
         },
         {
           "model": "Cohere-Embed-V5-Pro",
           "version": "1",
-          "lifecycle": "Preview",
-          "retirement_date": "2027-01-23",
+          "lifecycle": "GA",
+          "retirement_date": "2027-08-10",
           "replacement": null
         },
         {
           "model": "Cohere-parse-v5",
           "version": "1",
           "lifecycle": "Preview",
-          "retirement_date": "2026-12-15",
+          "retirement_date": "2027-01-15",
           "replacement": null
         },
         {
@@ -643,15 +643,15 @@
         {
           "model": "Cohere-rerank-v5-fast",
           "version": "1",
-          "lifecycle": "Preview",
-          "retirement_date": "2027-02-12",
+          "lifecycle": "GA",
+          "retirement_date": "2027-08-10",
           "replacement": null
         },
         {
           "model": "Cohere-rerank-v5-pro",
           "version": "1",
-          "lifecycle": "Preview",
-          "retirement_date": "2027-02-12",
+          "lifecycle": "GA",
+          "retirement_date": "2027-08-10",
           "replacement": null
         },
         {
@@ -706,7 +706,7 @@
           "model": "DeepSeek-V4-Flash-0731",
           "version": "2026-07-31",
           "lifecycle": "Preview",
-          "retirement_date": "2026-12-03",
+          "retirement_date": "2027-03-06",
           "replacement": null
         },
         {
@@ -727,7 +727,7 @@
           "model": "DeepSeek-V4.1-Flash",
           "version": "2026-09-10",
           "lifecycle": "Preview",
-          "retirement_date": "2026-12-15",
+          "retirement_date": "2027-03-06",
           "replacement": null
         },
         {

@@ -1,0 +1,114 @@
+Diff: index.html -> index-new.html
+
+=== aws ===
+  generated: 2026-12-06 -> 2026-12-13
+  models: 151 -> 151
+  changed (22):
+    ~ [Anthropic] Claude Sonnet 5.5
+        s: 2 region(s) changed support: ap-northeast-1: [Global] -> [Geo,Global]; ap-northeast-3: [Global] -> [Geo,Global]
+    ~ [Anthropic] Claude Sonnet 4.5
+        retirementDate: "2027-04-27" -> "2027-04-08"
+    ~ [Anthropic] Claude 3 Haiku
+        retirementDate: "2026-11-27" -> "2026-09-10"
+    ~ [Anthropic] Claude 3 Sonnet
+        retirementDate: "2026-11-27" -> "2026-11-13"
+    ~ [Meta] Llama 3 70B Instruct
+        retirementDate: "2027-05-09" -> "2027-03-30"
+    ~ [Meta] Llama 3 8B Instruct
+        retirementDate: "2027-05-09" -> "2027-03-30"
+    ~ [Stability AI] Stable Diffusion 3.5 Large
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Core 1.0
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Ultra 1.0
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Control Structure
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Conservative Upscale
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Fast Upscale
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Control Sketch
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Search and Recolor
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Creative Upscale
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Erase Object
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Inpaint
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Outpaint
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Search and Replace
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Style Transfer
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Style Guide
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+    ~ [Stability AI] Stable Image Remove Background
+        lifecycle: null -> "EOL"
+        retirementDate: null -> "2027-05-09"
+
+=== azure ===
+  generated: 2026-12-06 -> 2026-12-13
+  models: 167 -> 167
+  changed (18):
+    ~ [OpenAI] gpt-4o-mini-transcribe (2025-03-20)
+        replacement: null -> "gpt-live-transcribe, gpt-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
+    ~ [OpenAI] gpt-4o-mini-transcribe (2025-12-15)
+        replacement: null -> "gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
+    ~ [OpenAI] gpt-4o-mini-tts (2025-03-20)
+        replacement: null -> "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
+    ~ [OpenAI] gpt-4o-mini-tts (2025-12-15)
+        replacement: null -> "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
+    ~ [OpenAI] gpt-4o-transcribe (2025-03-20)
+        replacement: null -> "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech, MAI-Transcribe-2.5"
+    ~ [OpenAI] gpt-4o-transcribe-diarize (2025-10-15)
+        replacement: null -> "Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 5 (with diarization enabled)"
+    ~ [OpenAI] gpt-audio (2025-08-28)
+        replacement: null -> "gpt-audio-1.5"
+    ~ [OpenAI] gpt-audio-mini (2025-10-06)
+        replacement: null -> "gpt-audio-1.5"
+    ~ [OpenAI] gpt-audio-mini (2025-12-15)
+        replacement: null -> "gpt-audio-1.5"
+    ~ [OpenAI] gpt-live-1 (2026-09-10)
+        replacement: null -> "gpt-live-1.1"
+    ~ [OpenAI] gpt-realtime (2025-08-28)
+        replacement: null -> "gpt-realtime-2.1"
+    ~ [OpenAI] gpt-realtime-1.5 (2026-02-23)
+        replacement: null -> "gpt-realtime-2.1"
+    ~ [OpenAI] gpt-realtime-mini (2025-10-06)
+        replacement: null -> "gpt-realtime-2.1-mini"
+    ~ [OpenAI] gpt-realtime-mini (2025-12-15)
+        replacement: null -> "gpt-realtime-2.1-mini"
+    ~ [DeepSeek] DeepSeek-V4-Flash-0731 (2026-07-31)
+        retirementDate: "2026-12-03" -> "2027-03-06"
+    ~ [OpenAI] tts (001)
+        retirementDate: "2026-12-15" -> "2027-01-20"
+        replacement: null -> "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
+    ~ [OpenAI] tts-hd (001)
+        retirementDate: "2026-12-15" -> "2027-01-20"
+        replacement: null -> "Azure Text to speech, Azure Speech DragonHD, Azure Speech DragonHDOmni, MAI-Voice-2.1, MAI-Voice-2.1-Flash"
+    ~ [OpenAI] whisper (001)
+        retirementDate: "2026-12-15" -> "2027-02-26"
+        replacement: null -> "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe, Azure LLM Speech, MAI-Transcribe-2.5 5 Translation: gpt-realtime-translate or Azure LLM Speech"
+
+=== gcp ===
+  models: 287 -> 287
+  changed (0):
