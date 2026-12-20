@@ -711,6 +711,48 @@
     "provider": "Meta",
     "deployment_type": "Global Standard",
     "models": [
+      "muse-ember-1.1 (public preview)"
+    ],
+    "offer_availability_region": {
+      "base": "Microsoft Managed Countries/Regions",
+      "exclude": [],
+      "include_additional": []
+    },
+    "hub_project_region_deployment": [],
+    "note": "No region matrix data available on this page for this model/deployment type."
+  },
+  {
+    "provider": "Meta",
+    "deployment_type": "Global Standard",
+    "models": [
+      "muse-spark-1.3 (public preview)"
+    ],
+    "offer_availability_region": {
+      "base": "Microsoft Managed Countries/Regions",
+      "exclude": [],
+      "include_additional": []
+    },
+    "hub_project_region_deployment": [],
+    "note": "No region matrix data available on this page for this model/deployment type."
+  },
+  {
+    "provider": "Meta",
+    "deployment_type": "Global Standard",
+    "models": [
+      "muse-wonder-1.0 (public preview)"
+    ],
+    "offer_availability_region": {
+      "base": "Microsoft Managed Countries/Regions",
+      "exclude": [],
+      "include_additional": []
+    },
+    "hub_project_region_deployment": [],
+    "note": "No region matrix data available on this page for this model/deployment type."
+  },
+  {
+    "provider": "Meta",
+    "deployment_type": "Global Standard",
+    "models": [
       "Llama-4-Scout-17B-16E-Instruct"
     ],
     "offer_availability_region": {

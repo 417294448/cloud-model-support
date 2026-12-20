@@ -1,0 +1,70 @@
+Diff: index.html -> index-new.html
+
+=== aws ===
+  generated: 2026-12-13 -> 2026-12-20
+  models: 151 -> 151
+  changed (3):
+    ~ [Anthropic] Claude Haiku 5.5
+        s: 3 region(s) changed support: eu-west-2: [Geo,Global] -> [In-Region,Geo,Global]; ap-south-1: [Global] -> [Geo,Global]; ap-south-2: [Global] -> [Geo,Global]
+    ~ [Anthropic] Claude Sonnet 5.5
+        s: 1 region(s) changed support: eu-west-2: [Geo,Global] -> [In-Region,Geo,Global]
+    ~ [Anthropic] Claude Opus 5.5
+        s: 1 region(s) changed support: ap-northeast-2: [Global] -> [In-Region,Global]
+
+=== azure ===
+  generated: 2026-12-13 -> 2026-12-20
+  models: 167 -> 173
+  added (7): [OpenAI] gpt-6.3-astra (2026-12-11), [OpenAI] gpt-image-2.6-flare (2026-11-04), [OpenAI] gpt-image-2.6-sunburst (2026-11-04), [OpenAI] gpt-live-1.1 (2026-11-19), [Meta Llama] muse-ember-1.1 (public preview), [Meta Llama] muse-spark-1.3 (public preview), [Meta Llama] muse-wonder-1.0 (public preview)
+  removed (1): [OpenAI] gpt-image-1 (2025-04-15)
+  changed (18):
+    ~ [OpenAI] gpt-4.1-mini (2025-04-14)
+        replacement: null -> "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)"
+    ~ [OpenAI] gpt-4o (2024-08-06)
+        replacement: "gpt-5.1" -> "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)"
+    ~ [OpenAI] gpt-4o (2024-11-20)
+        replacement: "gpt-5.1" -> "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)"
+    ~ [OpenAI] gpt-4o-mini (2024-07-18)
+        replacement: null -> "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)"
+    ~ [OpenAI] gpt-6-luna (2026-09-22)
+        s: 5 region(s) changed support: australiaeast: [Std·G,Prov·G] -> [Std·G,Std·D,Prov·G]; japaneast: [Std·G,Prov·G] -> [Std·G,Std·D,Prov·G]; koreacentral: [Std·G,Prov·G] -> [Std·G,Std·D,Prov·G]; southeastasia: [Std·G,Prov·G] -> [Std·G,Std·D,Prov·G]; southindia: [Std·G,Prov·G] -> [Std·G,Std·D,Prov·G]
+    ~ [OpenAI] gpt-image-1-mini (2025-10-06)
+        retirementDate: "2027-04-07" -> "2027-03-01"
+        replacement: null -> "gpt-image-2.6-flare"
+    ~ [OpenAI] gpt-image-1.5 (2025-12-16)
+        retirementDate: "2027-06-16" -> "2027-03-01"
+        replacement: null -> "gpt-image-2.6-flare"
+    ~ [OpenAI] gpt-image-2 (2026-04-21)
+        retirementDate: "2027-10-21" -> "2027-03-01"
+        replacement: null -> "gpt-image-2.6-flare or gpt-image-2.6-sunburst"
+    ~ [OpenAI] gpt-live-1 (2026-09-10)
+        lifecycle: "GA" -> null
+        retirementDate: "2027-09-10" -> null
+        replacement: "gpt-live-1.1" -> null
+    ~ [OpenAI] gpt-live-transcribe (2026-07-28)
+        s: 3 region(s) changed support: centralus: [Std·G] -> [Std·G,Std·D]; eastus2: [Std·G] -> [Std·G,Std·D]; westus3: [Std·G] -> [Std·G,Std·D]
+    ~ [OpenAI] gpt-realtime-1.5 (2026-02-23)
+        lifecycle: "GA" -> null
+        retirementDate: "2027-08-24" -> null
+        replacement: "gpt-realtime-2.1" -> null
+    ~ [OpenAI] gpt-realtime-2.1 (2026-07-07)
+        lifecycle: "GA" -> null
+        retirementDate: "2027-07-31" -> null
+        replacement: null -> null
+    ~ [OpenAI] gpt-realtime-2.1-mini (2026-07-07)
+        lifecycle: "GA" -> null
+        retirementDate: "2027-07-31" -> null
+        replacement: null -> null
+    ~ [OpenAI] gpt-transcribe (2026-07-28)
+        s: 3 region(s) changed support: centralus: [Std·G] -> [Std·G,Std·D]; eastus2: [Std·G] -> [Std·G,Std·D]; westus3: [Std·G] -> [Std·G,Std·D]
+    ~ [Microsoft] Microsoft-Decision-1.1 (1)
+        s: +10 region(s) gained (brazilsouth, canadacentral, canadaeast, norwayeast, switzerlandnorth, switzerlandwest, uksouth, ukwest, southafricanorth, uaenorth); 6 region(s) changed support: australiaeast: [Std·D] -> [Std·G,Std·D]; japaneast: [Std·D] -> [Std·G,Std·D]; japanwest: [Std·D] -> [Std·G,Std·D]; koreacentral: [Std·D] -> [Std·G,Std·D]; southeastasia: [Std·D] -> [Std·G,Std·D]; ...
+    ~ [OpenAI] o1 (2024-12-17)
+        s: 9 region(s) changed support: centralus: [Prov·G] -> [Std·D,Prov·G]; eastus: [Prov·G,Prov·D] -> [Std·D,Prov·G,Prov·D]; eastus2: [Prov·G,Prov·D] -> [Std·D,Prov·G,Prov·D]; northcentralus: [Prov·G,Prov·D] -> [Std·D,Prov·G,Prov·D]; westus3: [Prov·G,Prov·D,Prov·R] -> [Std·D,Prov·G,Prov·D,Prov·R]; ...
+    ~ [OpenAI] o3 (2025-04-16)
+        s: 4 region(s) changed support: eastus2: [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; northcentralus: [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; westus3: [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; swedencentral: [Prov·G,Prov·D,Bat·G,Bat·D] -> [Std·D,Prov·G,Prov·D,Bat·G,Bat·D]
+    ~ [OpenAI] o3-mini (2025-01-31)
+        s: 4 region(s) changed support: eastus2: [Prov·G,Prov·D,Prov·R,Bat·G,Bat·D] -> [Std·G,Std·D,Prov·G,Prov·D,Prov·R,Bat·G,Bat·D]; northcentralus: [Prov·G,Prov·D,Bat·G,Bat·D] -> [Std·G,Std·D,Prov·G,Prov·D,Bat·G,Bat·D]; westus3: [Prov·G,Prov·D,Bat·G,Bat·D] -> [Std·G,Std·D,Prov·G,Prov·D,Bat·G,Bat·D]; swedencentral: [Prov·G,Prov·D,Prov·R,Bat·G] -> [Std·G,Std·D,Prov·G,Prov·D,Prov·R,Bat·G]
+
+=== gcp ===
+  models: 287 -> 287
+  changed (0):

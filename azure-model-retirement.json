@@ -24,7 +24,7 @@
           "version": "2025-04-14",
           "lifecycle": "Deprecated",
           "retirement_date": "2027-04-14",
-          "replacement": null
+          "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)"
         },
         {
           "model": "gpt-4.1-nano",
@@ -45,21 +45,21 @@
           "version": "2024-08-06",
           "lifecycle": "Deprecated",
           "retirement_date": "2027-04-14",
-          "replacement": "gpt-5.1"
+          "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)"
         },
         {
           "model": "gpt-4o",
           "version": "2024-11-20",
           "lifecycle": "Legacy",
           "retirement_date": "2027-04-14",
-          "replacement": "gpt-5.1"
+          "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5.1 (2025-11-13)"
         },
         {
           "model": "gpt-4o-mini",
           "version": "2024-07-18",
           "lifecycle": "Deprecated",
           "retirement_date": "2027-04-14",
-          "replacement": null
+          "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22) Regional: gpt-5-mini (2025-08-07)"
         },
         {
           "model": "gpt-4o-mini-transcribe",
@@ -352,22 +352,22 @@
           "model": "gpt-image-1-mini",
           "version": "2025-10-06",
           "lifecycle": "GA",
-          "retirement_date": "2027-04-07",
-          "replacement": null
+          "retirement_date": "2027-03-01",
+          "replacement": "gpt-image-2.6-flare"
         },
         {
           "model": "gpt-image-1.5",
           "version": "2025-12-16",
           "lifecycle": "GA",
-          "retirement_date": "2027-06-16",
-          "replacement": null
+          "retirement_date": "2027-03-01",
+          "replacement": "gpt-image-2.6-flare"
         },
         {
           "model": "gpt-image-2",
           "version": "2026-04-21",
           "lifecycle": "GA",
-          "retirement_date": "2027-10-21",
-          "replacement": null
+          "retirement_date": "2027-03-01",
+          "replacement": "gpt-image-2.6-flare or gpt-image-2.6-sunburst"
         },
         {
           "model": "gpt-image-2.5-flare",
@@ -384,11 +384,18 @@
           "replacement": null
         },
         {
-          "model": "gpt-live-1",
-          "version": "2026-09-10",
+          "model": "gpt-image-2.6-flare",
+          "version": "2026-11-04",
           "lifecycle": "GA",
-          "retirement_date": "2027-09-10",
-          "replacement": "gpt-live-1.1"
+          "retirement_date": "2027-11-04",
+          "replacement": null
+        },
+        {
+          "model": "gpt-image-2.6-sunburst",
+          "version": "2026-11-04",
+          "lifecycle": "GA",
+          "retirement_date": "2027-11-04",
+          "replacement": null
         },
         {
           "model": "gpt-live-transcribe",
@@ -405,32 +412,11 @@
           "replacement": "gpt-realtime-2.1"
         },
         {
-          "model": "gpt-realtime-1.5",
-          "version": "2026-02-23",
-          "lifecycle": "GA",
-          "retirement_date": "2027-08-24",
-          "replacement": "gpt-realtime-2.1"
-        },
-        {
           "model": "gpt-realtime-2",
           "version": "2026-05-06",
           "lifecycle": "Preview",
           "retirement_date": "2027-01-20",
           "replacement": "gpt-realtime-2.1"
-        },
-        {
-          "model": "gpt-realtime-2.1",
-          "version": "2026-07-07",
-          "lifecycle": "GA",
-          "retirement_date": "2027-07-31",
-          "replacement": null
-        },
-        {
-          "model": "gpt-realtime-2.1-mini",
-          "version": "2026-07-07",
-          "lifecycle": "GA",
-          "retirement_date": "2027-07-31",
-          "replacement": null
         },
         {
           "model": "gpt-realtime-mini",
