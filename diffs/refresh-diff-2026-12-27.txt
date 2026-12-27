@@ -1,0 +1,38 @@
+Diff: index.html -> index-new.html
+
+=== aws ===
+  generated: 2026-12-20 -> 2026-12-27
+  models: 151 -> 157
+  added (6): [Anthropic] Claude Opus 5.6, [Anthropic] Claude Sonnet 5.6, [OpenAI] GPT-6.3 Astra, [OpenAI] GPT-6.2 Astra, [OpenAI] GPT-6.2 Sol, [OpenAI] Daybreak Red: GPT-6.2 Cyber
+  changed (3):
+    ~ [Anthropic] Claude Fable 5.2
+        s: 8 region(s) changed support: eu-central-1: [Global] -> [Geo,Global]; eu-central-2: [Global] -> [Geo,Global]; eu-north-1: [Global] -> [Geo,Global]; eu-south-1: [Global] -> [Geo,Global]; eu-south-2: [Global] -> [Geo,Global]; ...
+    ~ [Anthropic] Claude Mythos 5.2
+        s: 8 region(s) changed support: eu-central-1: [Global] -> [Geo,Global]; eu-central-2: [Global] -> [Geo,Global]; eu-north-1: [Global] -> [Geo,Global]; eu-south-1: [Global] -> [Geo,Global]; eu-south-2: [Global] -> [Geo,Global]; ...
+    ~ [OpenAI] GPT-6.1 Terra
+        api: null -> {"rt":true,"mt":true}
+
+=== azure ===
+  generated: 2026-12-20 -> 2026-12-27
+  models: 173 -> 175
+  added (2): [Anthropic] Claude Opus 5.6, [Anthropic] Claude Sonnet 5.6
+  changed (7):
+    ~ [OpenAI] gpt-6.2-astra (2026-11-17)
+        s: 27 region(s) changed support: brazilsouth: [Std·G] -> [Std·G,Prov·G]; canadacentral: [Std·G] -> [Std·G,Prov·G]; canadaeast: [Std·G] -> [Std·G,Prov·G]; centralus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G]; eastus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G]; ...
+    ~ [OpenAI] gpt-6.2-sol (2026-11-17)
+        s: 27 region(s) changed support: brazilsouth: [Std·G] -> [Std·G,Prov·G]; canadacentral: [Std·G] -> [Std·G,Prov·G]; canadaeast: [Std·G] -> [Std·G,Prov·G]; centralus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G]; eastus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G]; ...
+    ~ [OpenAI] gpt-6.3-astra (2026-12-11)
+        s: 28 region(s) changed support: brazilsouth: [Std·G] -> [Std·G,Prov·G]; canadacentral: [Std·G] -> [Std·G,Prov·G]; canadaeast: [Std·G] -> [Std·G,Prov·G]; centralus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G,Prov·D]; eastus: [Std·G,Std·D] -> [Std·G,Std·D,Prov·G,Prov·D]; ...
+    ~ [Anthropic] Claude Opus 5.5 Fast
+        retirementDate: "2027-01-15" -> null
+    ~ [Anthropic] Claude Opus 4.6
+        retirementDate: "2027-02-02" -> null
+    ~ [Anthropic] Claude Sonnet 4.6
+        retirementDate: "2027-02-10" -> null
+    ~ [Anthropic] Claude Haiku 4.5
+        retirementDate: "2027-02-22" -> null
+        replacement: "claude-haiku-5-5" -> null
+
+=== gcp ===
+  models: 287 -> 287
+  changed (0):

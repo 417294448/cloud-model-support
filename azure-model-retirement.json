@@ -1014,7 +1014,7 @@
           "model": "claude-sonnet-4-6",
           "version": "1",
           "lifecycle": "GA",
-          "retirement_date": "2027-02-10",
+          "retirement_date": null,
           "replacement": null
         },
         {
@@ -1028,7 +1028,7 @@
           "model": "claude-opus-5-5-fast",
           "version": "2",
           "lifecycle": "GA",
-          "retirement_date": "2027-01-15",
+          "retirement_date": null,
           "replacement": null
         },
         {
@@ -1070,7 +1070,7 @@
           "model": "claude-opus-4-6",
           "version": "1",
           "lifecycle": "GA",
-          "retirement_date": "2027-02-02",
+          "retirement_date": null,
           "replacement": null
         },
         {
@@ -1084,15 +1084,15 @@
           "model": "claude-haiku-4-5",
           "version": "1",
           "lifecycle": "GA",
-          "retirement_date": "2027-02-22",
-          "replacement": "claude-haiku-5-5"
+          "retirement_date": null,
+          "replacement": null
         },
         {
           "model": "claude-haiku-4-5",
           "version": "2",
           "lifecycle": "GA",
-          "retirement_date": "2027-02-22",
-          "replacement": "claude-haiku-5-5"
+          "retirement_date": null,
+          "replacement": null
         },
         {
           "model": "claude-fable-5-1",
