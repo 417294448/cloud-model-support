@@ -78,6 +78,13 @@ aws-build-test/
 .trae-html-share-packages/
 .claude/settings.local.json
 
+# design-taste-frontend skill working artifacts (look screenshots, opening kits, redesign scratch);
+# regenerate on demand, never part of the deployed page
+.taste-skill/
+
+# Local screenshot scratch directory (Trae image tool)
+.screenshots/
+
 # Editor / OS noise
 .vscode/
 .idea/
